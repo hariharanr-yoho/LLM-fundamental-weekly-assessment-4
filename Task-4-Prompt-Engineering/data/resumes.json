@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "paragraph": "John Smith is a Python developer with 5 years of experience in Python, Django, SQL and REST APIs.",
+    "expected": {
+      "name": "John Smith",
+      "skills": ["Python", "Django", "SQL", "REST APIs"],
+      "years_experience": 5
+    }
+  },
+  {
+    "id": 2,
+    "paragraph": "Sarah Johnson is a data analyst with 3 years of experience using Excel, SQL, Power BI and Tableau.",
+    "expected": {
+      "name": "Sarah Johnson",
+      "skills": ["Excel", "SQL", "Power BI", "Tableau"],
+      "years_experience": 3
+    }
+  },
+  {
+    "id": 3,
+    "paragraph": "Michael Brown has worked as a Java developer for 7 years. His skills include Java, Spring Boot, Microservices and AWS.",
+    "expected": {
+      "name": "Michael Brown",
+      "skills": ["Java", "Spring Boot", "Microservices", "AWS"],
+      "years_experience": 7
+    }
+  },
+  {
+    "id": 4,
+    "paragraph": "Emily Davis is a UI/UX designer with 2 years of experience in Figma, Adobe XD, HTML and CSS.",
+    "expected": {
+      "name": "Emily Davis",
+      "skills": ["Figma", "Adobe XD", "HTML", "CSS"],
+      "years_experience": 2
+    }
+  },
+  {
+    "id": 5,
+    "paragraph": "David Wilson is a DevOps engineer with 6 years of experience in Docker, Kubernetes, Jenkins, Linux and Terraform.",
+    "expected": {
+      "name": "David Wilson",
+      "skills": ["Docker", "Kubernetes", "Jenkins", "Linux", "Terraform"],
+      "years_experience": 6
+    }
+  }
+]

@@ -1,0 +1,12 @@
+Write a creative short story of approximately
+100 words.
+
+Topic:
+A robot discovers an abandoned library where
+books can communicate with humans.
+
+Requirements:
+- Give the robot an interesting personality.
+- Include an unexpected twist.
+- Use imaginative language.
+- Make the ending memorable.

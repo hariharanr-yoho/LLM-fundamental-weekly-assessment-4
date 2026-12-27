@@ -1,0 +1,566 @@
+{
+    "v1": {
+        "mode": "SIMULATED",
+        "correct": 9,
+        "total": 15,
+        "accuracy": 60.0,
+        "predictions": [
+            {
+                "id": 1,
+                "expected": {
+                    "category": "Billing",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "category": "Billing",
+                    "priority": "Low"
+                },
+                "correct": false
+            },
+            {
+                "id": 2,
+                "expected": {
+                    "category": "Billing",
+                    "priority": "Low"
+                },
+                "predicted": {
+                    "category": "Billing",
+                    "priority": "High"
+                },
+                "correct": false
+            },
+            {
+                "id": 3,
+                "expected": {
+                    "category": "Billing",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "category": "Billing",
+                    "priority": "Low"
+                },
+                "correct": false
+            },
+            {
+                "id": 4,
+                "expected": {
+                    "category": "Billing",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "category": "Billing",
+                    "priority": "Low"
+                },
+                "correct": false
+            },
+            {
+                "id": 5,
+                "expected": {
+                    "category": "Billing",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "category": "Billing",
+                    "priority": "Low"
+                },
+                "correct": false
+            },
+            {
+                "id": 6,
+                "expected": {
+                    "category": "Technical",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "category": "Technical",
+                    "priority": "Low"
+                },
+                "correct": false
+            },
+            {
+                "id": 7,
+                "expected": {
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "correct": true
+            },
+            {
+                "id": 8,
+                "expected": {
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "correct": true
+            },
+            {
+                "id": 9,
+                "expected": {
+                    "category": "Technical",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "category": "Technical",
+                    "priority": "High"
+                },
+                "correct": true
+            },
+            {
+                "id": 10,
+                "expected": {
+                    "category": "Technical",
+                    "priority": "Low"
+                },
+                "predicted": {
+                    "category": "Technical",
+                    "priority": "Low"
+                },
+                "correct": true
+            },
+            {
+                "id": 11,
+                "expected": {
+                    "category": "Account",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "category": "Account",
+                    "priority": "High"
+                },
+                "correct": true
+            },
+            {
+                "id": 12,
+                "expected": {
+                    "category": "Account",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "category": "Account",
+                    "priority": "Medium"
+                },
+                "correct": true
+            },
+            {
+                "id": 13,
+                "expected": {
+                    "category": "Account",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "category": "Account",
+                    "priority": "Medium"
+                },
+                "correct": true
+            },
+            {
+                "id": 14,
+                "expected": {
+                    "category": "Account",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "category": "Account",
+                    "priority": "High"
+                },
+                "correct": true
+            },
+            {
+                "id": 15,
+                "expected": {
+                    "category": "Account",
+                    "priority": "Low"
+                },
+                "predicted": {
+                    "category": "Account",
+                    "priority": "Low"
+                },
+                "correct": true
+            }
+        ]
+    },
+    "v2": {
+        "mode": "SIMULATED",
+        "correct": 12,
+        "total": 15,
+        "accuracy": 80.0,
+        "predictions": [
+            {
+                "id": 1,
+                "expected": {
+                    "category": "Billing",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "category": "Billing",
+                    "priority": "Low"
+                },
+                "correct": false
+            },
+            {
+                "id": 2,
+                "expected": {
+                    "category": "Billing",
+                    "priority": "Low"
+                },
+                "predicted": {
+                    "category": "Billing",
+                    "priority": "High"
+                },
+                "correct": false
+            },
+            {
+                "id": 3,
+                "expected": {
+                    "category": "Billing",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "category": "Billing",
+                    "priority": "Low"
+                },
+                "correct": false
+            },
+            {
+                "id": 4,
+                "expected": {
+                    "category": "Billing",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "category": "Billing",
+                    "priority": "Medium"
+                },
+                "correct": true
+            },
+            {
+                "id": 5,
+                "expected": {
+                    "category": "Billing",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "category": "Billing",
+                    "priority": "Medium"
+                },
+                "correct": true
+            },
+            {
+                "id": 6,
+                "expected": {
+                    "category": "Technical",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "category": "Technical",
+                    "priority": "High"
+                },
+                "correct": true
+            },
+            {
+                "id": 7,
+                "expected": {
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "correct": true
+            },
+            {
+                "id": 8,
+                "expected": {
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "correct": true
+            },
+            {
+                "id": 9,
+                "expected": {
+                    "category": "Technical",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "category": "Technical",
+                    "priority": "High"
+                },
+                "correct": true
+            },
+            {
+                "id": 10,
+                "expected": {
+                    "category": "Technical",
+                    "priority": "Low"
+                },
+                "predicted": {
+                    "category": "Technical",
+                    "priority": "Low"
+                },
+                "correct": true
+            },
+            {
+                "id": 11,
+                "expected": {
+                    "category": "Account",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "category": "Account",
+                    "priority": "High"
+                },
+                "correct": true
+            },
+            {
+                "id": 12,
+                "expected": {
+                    "category": "Account",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "category": "Account",
+                    "priority": "Medium"
+                },
+                "correct": true
+            },
+            {
+                "id": 13,
+                "expected": {
+                    "category": "Account",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "category": "Account",
+                    "priority": "Medium"
+                },
+                "correct": true
+            },
+            {
+                "id": 14,
+                "expected": {
+                    "category": "Account",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "category": "Account",
+                    "priority": "High"
+                },
+                "correct": true
+            },
+            {
+                "id": 15,
+                "expected": {
+                    "category": "Account",
+                    "priority": "Low"
+                },
+                "predicted": {
+                    "category": "Account",
+                    "priority": "Low"
+                },
+                "correct": true
+            }
+        ]
+    },
+    "v3": {
+        "mode": "SIMULATED",
+        "correct": 14,
+        "total": 15,
+        "accuracy": 93.33,
+        "predictions": [
+            {
+                "id": 1,
+                "expected": {
+                    "category": "Billing",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "category": "Billing",
+                    "priority": "Low"
+                },
+                "correct": false
+            },
+            {
+                "id": 2,
+                "expected": {
+                    "category": "Billing",
+                    "priority": "Low"
+                },
+                "predicted": {
+                    "category": "Billing",
+                    "priority": "Low"
+                },
+                "correct": true
+            },
+            {
+                "id": 3,
+                "expected": {
+                    "category": "Billing",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "category": "Billing",
+                    "priority": "High"
+                },
+                "correct": true
+            },
+            {
+                "id": 4,
+                "expected": {
+                    "category": "Billing",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "category": "Billing",
+                    "priority": "Medium"
+                },
+                "correct": true
+            },
+            {
+                "id": 5,
+                "expected": {
+                    "category": "Billing",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "category": "Billing",
+                    "priority": "Medium"
+                },
+                "correct": true
+            },
+            {
+                "id": 6,
+                "expected": {
+                    "category": "Technical",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "category": "Technical",
+                    "priority": "High"
+                },
+                "correct": true
+            },
+            {
+                "id": 7,
+                "expected": {
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "correct": true
+            },
+            {
+                "id": 8,
+                "expected": {
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "correct": true
+            },
+            {
+                "id": 9,
+                "expected": {
+                    "category": "Technical",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "category": "Technical",
+                    "priority": "High"
+                },
+                "correct": true
+            },
+            {
+                "id": 10,
+                "expected": {
+                    "category": "Technical",
+                    "priority": "Low"
+                },
+                "predicted": {
+                    "category": "Technical",
+                    "priority": "Low"
+                },
+                "correct": true
+            },
+            {
+                "id": 11,
+                "expected": {
+                    "category": "Account",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "category": "Account",
+                    "priority": "High"
+                },
+                "correct": true
+            },
+            {
+                "id": 12,
+                "expected": {
+                    "category": "Account",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "category": "Account",
+                    "priority": "Medium"
+                },
+                "correct": true
+            },
+            {
+                "id": 13,
+                "expected": {
+                    "category": "Account",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "category": "Account",
+                    "priority": "Medium"
+                },
+                "correct": true
+            },
+            {
+                "id": 14,
+                "expected": {
+                    "category": "Account",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "category": "Account",
+                    "priority": "High"
+                },
+                "correct": true
+            },
+            {
+                "id": 15,
+                "expected": {
+                    "category": "Account",
+                    "priority": "Low"
+                },
+                "predicted": {
+                    "category": "Account",
+                    "priority": "Low"
+                },
+                "correct": true
+            }
+        ]
+    }
+}

@@ -1,0 +1,78 @@
+{
+    "plain": {
+        "mode": "SIMULATED",
+        "correct": 5,
+        "total": 5,
+        "accuracy": 100.0,
+        "outputs": [
+            {
+                "id": 1,
+                "expected": 25,
+                "predicted": 25,
+                "correct": true
+            },
+            {
+                "id": 2,
+                "expected": 180,
+                "predicted": 180,
+                "correct": true
+            },
+            {
+                "id": 3,
+                "expected": 600,
+                "predicted": 600,
+                "correct": true
+            },
+            {
+                "id": 4,
+                "expected": 52,
+                "predicted": 52,
+                "correct": true
+            },
+            {
+                "id": 5,
+                "expected": 6000,
+                "predicted": 6000,
+                "correct": true
+            }
+        ]
+    },
+    "step_instruction": {
+        "mode": "SIMULATED",
+        "correct": 5,
+        "total": 5,
+        "accuracy": 100.0,
+        "outputs": [
+            {
+                "id": 1,
+                "expected": 25,
+                "predicted": 25,
+                "correct": true
+            },
+            {
+                "id": 2,
+                "expected": 180,
+                "predicted": 180,
+                "correct": true
+            },
+            {
+                "id": 3,
+                "expected": 600,
+                "predicted": 600,
+                "correct": true
+            },
+            {
+                "id": 4,
+                "expected": 52,
+                "predicted": 52,
+                "correct": true
+            },
+            {
+                "id": 5,
+                "expected": 6000,
+                "predicted": 6000,
+                "correct": true
+            }
+        ]
+    }
+}

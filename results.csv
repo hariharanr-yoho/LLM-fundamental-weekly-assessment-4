@@ -1,0 +1,51 @@
+Test,Prompt,Result,Rating
+Summarisation,Summarise the customer support ticket in 3 bullet points,,5
+Summarisation,Summarise the customer support ticket in 3 bullet points.,"Arun purchased a laptop online last week.
+
+Although the payment was successful, the order status is still pending, and two attempts to contact customer support have not resolved the issue.
+
+Arun requests an immediate order status update or a refund.
+",5
+
+Classification,Classify this customer complaint into one category:,"Delivery, Payment, Product Damage, Refund or Other.
+
+Also give the reason.
+
+The customer received a damaged mobile phone.
+The screen is broken and the device does not
+turn on. The customer requests a replacement.
+end
+Classify this customer complaint into one category:
+Delivery, Payment, Product Damage, Refund or Other.
+
+Also give the reason.
+
+The customer received a damaged mobile phone.
+The screen is broken and the device does not turn on.
+The customer requests a replacement.",5
+
+Information extraction,Extract the following information from the text:,"Customer Name, Email, Order ID, Product,
+Amount and Status.
+
+Return the result in JSON format only.
+
+Customer Name: Priya
+Email: priya@example.com
+Order ID: ORD2026
+Product: Wireless Headphones
+Amount: 2500 INR
+Status: Refund Requested
+{  ""Customer Name"": ""Priya"",  ""Email"": ""priya@example.com"",  ""Order ID"": ""ORD2026"",  ""Product"": ""Wireless Headphones"",  ""Amount"": ""2500 INR"",  ""Status"": ""Refund Requested"" }",5
+
+ Translation,Translate the following English text into Tamil.,"Preserve the original meaning.
+
+Thank you for contacting customer support.
+Your complaint has been received.
+We will resolve your issue shortly.
+
+வாடிக்கையாளர் ஆதரவு மையத்தைத் தொடர்புகொண்டதற்கு நன்றி.
+
+உங்கள் புகார் எங்களுக்குக் கிடைத்துள்ளது.
+
+உங்கள் பிரச்சினையை விரைவில் தீர்த்து வைப்போம்.",5
+

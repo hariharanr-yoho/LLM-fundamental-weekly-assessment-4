@@ -1,0 +1,17 @@
+[
+  {"id":1,"ticket":"I was charged twice for my monthly subscription.","expected":{"category":"Billing","priority":"High"}},
+  {"id":2,"ticket":"Can I get an invoice for my previous payment?","expected":{"category":"Billing","priority":"Low"}},
+  {"id":3,"ticket":"My refund has not arrived after 15 days.","expected":{"category":"Billing","priority":"High"}},
+  {"id":4,"ticket":"How do I update my credit card details?","expected":{"category":"Billing","priority":"Medium"}},
+  {"id":5,"ticket":"I want to understand the additional tax on my bill.","expected":{"category":"Billing","priority":"Medium"}},
+  {"id":6,"ticket":"The application crashes every time I open it.","expected":{"category":"Technical","priority":"High"}},
+  {"id":7,"ticket":"The dashboard takes a long time to load.","expected":{"category":"Technical","priority":"Medium"}},
+  {"id":8,"ticket":"I cannot upload my PDF document.","expected":{"category":"Technical","priority":"Medium"}},
+  {"id":9,"ticket":"The website is completely unavailable.","expected":{"category":"Technical","priority":"High"}},
+  {"id":10,"ticket":"The search button sometimes returns incorrect results.","expected":{"category":"Technical","priority":"Low"}},
+  {"id":11,"ticket":"I forgot my password and cannot log in.","expected":{"category":"Account","priority":"High"}},
+  {"id":12,"ticket":"Please change the email address associated with my account.","expected":{"category":"Account","priority":"Medium"}},
+  {"id":13,"ticket":"I want to delete my account permanently.","expected":{"category":"Account","priority":"Medium"}},
+  {"id":14,"ticket":"My account has been locked after several login attempts.","expected":{"category":"Account","priority":"High"}},
+  {"id":15,"ticket":"How can I change my profile picture?","expected":{"category":"Account","priority":"Low"}}
+]

@@ -1,0 +1,27 @@
+BAD PROMPT 1:
+Read this ticket and tell me what it is.
+
+IMPROVED PROMPT 1:
+Classify the customer support ticket into exactly
+one category: Billing, Technical or Account.
+Assign one priority: Low, Medium or High.
+Return valid JSON with category and priority.
+
+BAD PROMPT 2:
+Get information from this resume.
+
+IMPROVED PROMPT 2:
+Extract the full name, technical skills and years
+of experience from the resume.
+Return valid JSON with exactly three keys:
+name, skills and years_experience.
+Do not invent missing information.
+
+BAD PROMPT 3:
+Write something interesting about technology.
+
+IMPROVED PROMPT 3:
+Write a creative story of approximately 100 words
+about a robot helping a small village.
+Include a main character, conflict and unexpected
+solution. End with a meaningful message.

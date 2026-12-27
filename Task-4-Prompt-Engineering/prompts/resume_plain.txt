@@ -1,0 +1,7 @@
+Extract the person's name, skills and years of
+experience from the resume.
+
+Resume:
+{paragraph}
+
+Return the information as JSON.

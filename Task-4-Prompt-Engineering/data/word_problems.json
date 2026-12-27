@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "question": "A shop has 20 apples. It sells 7 and buys 12 more. How many apples are there?",
+    "answer": 25
+  },
+  {
+    "id": 2,
+    "question": "A train travels 60 km per hour for 3 hours. What distance does it cover?",
+    "answer": 180
+  },
+  {
+    "id": 3,
+    "question": "A product costs 800 rupees. It receives a 25 percent discount. What is the final price?",
+    "answer": 600
+  },
+  {
+    "id": 4,
+    "question": "There are 5 boxes with 12 books each. If 8 books are removed, how many remain?",
+    "answer": 52
+  },
+  {
+    "id": 5,
+    "question": "A person saves 500 rupees every month. How much will they save in 12 months?",
+    "answer": 6000
+  }
+]

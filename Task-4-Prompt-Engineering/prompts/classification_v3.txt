@@ -1,0 +1,25 @@
+ROLE:
+You are an expert ticket classification assistant.
+
+TASK:
+Classify tickets using the following examples.
+
+EXAMPLE 1:
+Ticket: I was charged twice.
+Output: {"category":"Billing","priority":"High"}
+
+EXAMPLE 2:
+Ticket: The application takes too long to load.
+Output: {"category":"Technical","priority":"Medium"}
+
+EXAMPLE 3:
+Ticket: I want to change my profile picture.
+Output: {"category":"Account","priority":"Low"}
+
+CONSTRAINTS:
+Use only Billing, Technical or Account.
+Use only Low, Medium or High.
+Return valid JSON without explanations.
+
+TICKET:
+{ticket}

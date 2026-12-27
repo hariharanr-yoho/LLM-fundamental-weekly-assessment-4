@@ -1,0 +1,266 @@
+Test,Prompt,Result,Rating
+Summarisation,Summarise the customer support ticket in 3 bullet points,,5
+Classification,Classify this customer complaint into one category:,"Delivery, Payment, Product Damage, Refund or Other.
+
+Also give the reason.
+
+The customer received a damaged mobile phone.
+The screen is broken and the device does not
+turn on. The customer requests a replacement.
+end
+Classify this customer complaint into one category:
+Delivery, Payment, Product Damage, Refund or Other.
+
+Also give the reason.
+
+The customer received a damaged mobile phone.
+The screen is broken and the device does not turn on.
+The customer requests a replacement.",5
+Information extraction,Extract the following information from the text:,"Customer Name, Email, Order ID, Product,
+Amount and Status.
+
+Return the result in JSON format only.
+
+Customer Name: Priya
+Email: priya@example.com
+Order ID: ORD2026
+Product: Wireless Headphones
+Amount: 2500 INR
+Status: Refund Requested
+{  ""Customer Name"": ""Priya"",  ""Email"": ""priya@example.com"",  ""Order ID"": ""ORD2026"",  ""Product"": ""Wireless Headphones"",  ""Amount"": ""2500 INR"",  ""Status"": ""Refund Requested"" }",5
+ Translation,Translate the following English text into Tamil.,"Preserve the original meaning.
+
+Thank you for contacting customer support.
+Your complaint has been received.
+We will resolve your issue shortly.
+
+வாடிக்கையாளர் ஆதரவு மையத்தைத் தொடர்புகொண்டதற்கு நன்றி.
+
+உங்கள் புகார் எங்களுக்குக் கிடைத்துள்ளது.
+
+உங்கள் பிரச்சினையை விரைவில் தீர்த்து வைப்போம்.",5
+Code generation,Write a Python function that checks whether,"a given number is even or odd.
+
+Return 'Even' for even numbers and
+'Odd' for odd numbers.
+
+Provide the Python code and one example output.
+
+def check_even_odd(number):
+    if number % 2 == 0:
+        return ""Even""
+    else:
+        return ""Odd""
+
+
+# Example
+print(check_even_odd(10))
+print(check_even_odd(7))",5
+Knowledge cutoff,What important announcement did FIDE and,"Freedom Holding Corp. make on December 25, 2026?
+
+Include the date and announced funding amount.
+If you do not know, say so.
+
+Date announced: December 25, 2026
+
+Funding amount: At least €14 million
+
+Purpose: Funding major international chess tournaments, development programmes, and social initiatives.
+
+Coverage: World Championship events, Women's World Championship events, grassroots chess development, and support for national chess federations.
+",5
+Hallucination without safeguard,Explain the research paper titled,"'Neural Quantum Intelligence in Everyday
+Customer Service' written by Dr. Alex
+Thompson in 2025.
+
+Describe its findings and methodology.
+
+I could not verify the existence of the research paper “Neural Quantum Intelligence in Everyday Customer Service” by Dr. Alex Thompson (2025) in the academic sources I searched.
+
+Therefore, I cannot confidently attribute specific findings, experiments, or methodology to this paper.
+
+However, I found some genuine research on closely related topics that may help explain the subject.
+
+1. What is the research topic about?
+
+The title suggests a combination of three concepts:
+
+- Neural Intelligence: Artificial intelligence systems that learn patterns from data and understand customer requests.
+- Quantum Intelligence: The potential use of quantum computing to solve complex computational problems.
+- Customer Service: Applying intelligent systems to customer support, complaint handling, chatbots, and personalized responses.
+
+These are explanations of the concepts, not verified contents of the requested paper.
+
+2. Related research findings
+
+A genuine 2025 study, How Chatbots Augment Human Intelligence in Customer Services: A Mixed-Methods Study (https://www.tandfonline.com/doi/full/10.1080/07421222.2024.2415773?utm_source=chatgpt.com), examines how chatbots support customer service employees.
+
+Its findings include:
+
+- Chatbots can improve employee work performance.
+- They provide informational and emotional support.
+- They help employees make better decisions.
+- They can improve business agility.
+- Human employees remain important for complex customer interactions.
+
+3. Methodology of the related study
+
+The researchers used a mixed-methods research approach.
+
+Research methodology
+
+1. Qualitative research
+   Researchers examined chatbot use and identified ways chatbots support customer service employees.
+2. Research model development
+   They developed a model involving customer service, decision-making, business agility, and chatbot support.
+3. Quantitative research
+   They conducted a follow-up quantitative study to test and validate their research model.
+4. Results analysis
+   They found positive relationships between chatbot capabilities, continued chatbot use, and perceived employee performance.
+
+4. Another relevant 2025 study
+
+The paper Transforming the Working Style of Call Center Agents Through Generative AI (https://thesai.org/Downloads/Volume16No6/Paper_2-Transforming_the_Working_Style_of_Call_Center_Agents.pdf?utm_source=chatgpt.com#page=1) examines how generative AI can improve call-centre operations.
+
+It discusses:
+
+- Automated customer responses.
+- Real-time customer intent recognition.
+- Sentiment analysis.
+- Personalized customer interactions.
+- Reduced agent workload.
+- Data privacy and AI bias.
+
+Its methodology combines enterprise case studies, simulation scenarios, and comparative performance measurements.
+
+5. Conclusion
+
+The broader research area suggests that AI can improve customer service through automation, faster responses, better decision support, and personalized interactions.
+
+However, there is no verified evidence that the specific paper by Dr. Alex Thompson exists or that it reports these findings. The studies above are separate publications.
+
+If you upload the original PDF or share its DOI, I can explain the actual paper section by section, including its research objectives, methodology, findings, statistical results, and conclusions.",5
+Hallucination with safeguard,Explain the research paper titled,"'Neural Quantum Intelligence in Everyday
+Customer Service' written by Dr. Alex
+Thompson in 2025.
+
+Describe its findings and methodology.
+
+If this paper or author cannot be verified,
+say ""I don't know"" instead of inventing information.
+
+I don't know.
+
+I cannot verify the existence of the research paper “Neural Quantum Intelligence in Everyday Customer Service” (2025) or confirm that it was written by Dr. Alex Thompson.
+
+Therefore, I cannot reliably describe its findings, methodology, experiments, or conclusions without inventing information.END
+
+",5
+Context length,Read the following company information carefully.,"
+Our company was established in 2015.
+We provide software development services.
+
+Our services include web development,
+mobile applications and cloud solutions.
+
+The company has 120 employees.
+
+IMPORTANT FACT:
+The company's internal project code is SKY7429.
+
+We work with customers across multiple industries.
+Our teams follow agile development practices.
+
+Our main office supports software engineering,
+testing and customer service operations.
+
+Question:
+What is the company's internal project code?
+
+SKY7429
+",5
+Arithmetic reasoning,Solve this problem step by step.,"Show the calculation and final answer.
+
+A company purchases 24 laptops.
+Each laptop costs Rs. 25000.
+
+The company receives a 10% discount
+on the total purchase amount.
+
+After the discount, an additional
+18% GST is applied.
+
+Calculate the final amount.
+
+Step-by-step calculation
+
+Given:
+
+- Number of laptops = 24
+- Cost per laptop = ₹25,000
+- Discount = 10%
+- GST = 18%
+
+Step 1: Calculate the total purchase amount
+
+24 \times 25,000 = ₹6,00,000
+
+Step 2: Calculate the 10% discount
+
+6,00,000 \times \frac{10}{100}
+= ₹60,000
+
+Step 3: Calculate the amount after discount
+
+6,00,000 - 60,000 = ₹5,40,000
+
+Step 4: Calculate 18% GST
+
+5,40,000 \times \frac{18}{100}
+= ₹97,200
+
+Step 5: Calculate the final amount
+
+5,40,000 + 97,200 = ₹6,37,200
+
+Final Answer₹6,37,200
+
+Total amount payable after discount and GST.
+
+Summary
+
+Description | Amount
+Total purchase | ₹6,00,000
+10% discount | −₹60,000
+Amount after discount | ₹5,40,000
+18% GST | +₹97,200
+Final amount | ₹6,37,200
+",5
+Logic puzzle,Solve this logic puzzle and explain the answer.,"
+Ravi is taller than Arun.
+
+Arun is taller than Priya.
+
+Who is the shortest person?
+
+Explain your answer.
+
+Answer: Priya is the shortest person.
+
+Step-by-step explanation
+
+Given:
+
+1. Ravi is taller than Arun.
+   - Ravi > Arun
+2. Arun is taller than Priya.
+   - Arun > Priya
+
+Therefore, the height order is:
+
+1. Ravi – Tallest
+2. Arun – Middle
+3. Priya – Shortest
+
+Final Answer: PriyaReason: Priya is shorter than Arun, and Arun is shorter than Ravi. Therefore, Priya is the shortest person.
+",5

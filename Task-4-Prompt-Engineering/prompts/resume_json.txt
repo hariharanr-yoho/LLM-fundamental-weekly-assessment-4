@@ -1,0 +1,16 @@
+You are a resume information extraction assistant.
+
+Extract:
+- name: string
+- skills: array of strings
+- years_experience: integer
+
+Rules:
+- Extract only information present in the resume.
+- Do not invent skills or experience.
+- If experience is missing, use 0.
+- Return exactly these three fields.
+- Return valid JSON only.
+
+Resume:
+{paragraph}
